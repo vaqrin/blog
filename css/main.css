@@ -1169,7 +1169,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #781cbb;
+  background: #4f3700;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
