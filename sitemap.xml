@@ -290,27 +290,6 @@
   </url>
   
   <url>
-    <loc>https://blog.alone-hk.cn/tags/ai/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.alone-hk.cn/tags/AutoGPT/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.alone-hk.cn/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.alone-hk.cn/tags/bard/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
@@ -339,7 +318,21 @@
   </url>
   
   <url>
-    <loc>https://blog.alone-hk.cn/tags/cloudflare/</loc>
+    <loc>https://blog.alone-hk.cn/tags/ai/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.alone-hk.cn/tags/AutoGPT/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.alone-hk.cn/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -347,6 +340,13 @@
   
   <url>
     <loc>https://blog.alone-hk.cn/tags/web/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.alone-hk.cn/tags/cloudflare/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -367,7 +367,7 @@
   </url>
   
   <url>
-    <loc>https://blog.alone-hk.cn/tags/%E7%AB%AF%E5%8F%A3/</loc>
+    <loc>https://blog.alone-hk.cn/tags/hugo/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -388,7 +388,7 @@
   </url>
   
   <url>
-    <loc>https://blog.alone-hk.cn/tags/hugo/</loc>
+    <loc>https://blog.alone-hk.cn/tags/%E7%AB%AF%E5%8F%A3/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
